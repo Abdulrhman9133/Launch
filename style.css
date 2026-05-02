@@ -1,0 +1,202 @@
+@import url('https://fonts.googleapis.com/css2?family=Indie+Flower&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    border: none;
+    outline: none;
+
+    text-decoration: none;
+    list-style-type: none;
+}
+
+:root{
+    --main-color:rgb(65, 128, 210);
+    --value:10px;
+}
+
+body{
+    height: 100svh;
+    max-width: 100svw;
+
+    font-family: "Indie Flower", cursive;
+}
+
+header{
+    padding: 20px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav{
+    display: flex;
+    width: 70%;
+    justify-content: space-between;
+    align-items: center;
+
+    gap: 20px;
+}
+
+header ul{
+    display: flex;
+    gap: 10px;
+}
+
+li a{
+    color: black;
+
+}
+
+.login{
+    background-color: transparent;
+    border: 1px solid var(--main-color);
+    color: var(--main-color);
+    padding: 5px var(--value);
+    border-radius: 10px;
+}
+
+.signup{
+    background-color: var(--main-color);
+    color: white;
+    padding: 5px 10px;
+    border-radius: 10px;
+}
+
+main{
+    height: 80%;
+
+    display: flex;
+    align-items: center;
+
+    background-image: url(./pilot.jpeg);
+    background-size: 300px 300px;
+    background-repeat: no-repeat;
+    background-position: center right;
+}
+
+.text{
+    width: 50%;
+
+    margin-left: 10%;
+}
+
+.text h2{
+    font-size:3rem;
+}
+
+.text p{
+    margin: 10px 0px;
+}
+
+.word{
+    color:var(--main-color) ;
+    background-color: rgba(65, 128, 210, 0.096);
+}
+
+
+.about{
+    display: flex;
+    align-items: center;
+}
+
+.about img{
+    width: 50%;
+    height: 80%;
+}
+
+.right{
+    display: flex;
+    flex-direction: column;
+
+    gap: 15px;
+}
+
+li i{
+    color: var(--main-color);
+}
+
+.info{
+    display: flex;
+    gap: 20px;
+}
+.plans{
+    padding:80px 10%;
+    text-align:center;
+    background:#f8f9fa;
+}
+
+.plans h2{
+    font-size:40px;
+    margin-bottom:10px;
+}
+
+.plan-text{
+    color:#777;
+    margin-bottom:50px;
+}
+
+.cards{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    flex-wrap:wrap;
+}
+
+.card{
+    background:#fff;
+    width: 300px;
+    padding:20px 25px;
+    border-radius:20px;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+    transition:.4s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card h3{
+    font-size:28px;
+    margin-bottom:20px;
+}
+
+.price{
+    color:#4f8dfd;
+    font-size:35px;
+    margin-bottom:30px;
+    font-weight:bold;
+}
+
+.card ul{
+    list-style:none;
+    text-align:left;
+    margin-bottom:30px;
+}
+
+.card ul li{
+    margin:15px 0;
+    color:#333;
+}
+
+.card ul li i{
+    color:#4f8dfd;
+    margin-right:10px;
+}
+
+.card button{
+    padding:12px 30px;
+    border:none;
+    border-radius:30px;
+    background:#4f8dfd;
+    color:white;
+    cursor:pointer;
+    font-size:16px;
+}
+
+.card button:hover{
+    background:#2d6eea;
+}
+
+.active{
+    transform:scale(1.05);
+}
